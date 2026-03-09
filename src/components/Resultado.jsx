@@ -43,14 +43,14 @@ const Resultado = ({ resultado }) => {
           Seu IMC é de: <span className="img-span">{resultado}</span>
         </h2>
       </div>
-      <table>
-        <thead>
+      <table className="tabela">
+        <thead className="tableHead">
           <tr>
             <th>Classificação</th>
             <th>Faixa de IMC</th>
           </tr>
         </thead>
-        <tbody>
+        <tbody className="tableBody">
             <tr>
                 <Tabela resultado={resultado} />
             </tr>
